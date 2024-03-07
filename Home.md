@@ -7,15 +7,17 @@ Pretende-se desenvolver uma solução para a gestão de um club de futebol:
 * Gestão Financeira e Económica;
 
 # SportsX
-![sports-x-logo-dark-2021](https://github.com/gmk99/SportsX/assets/121266544/738a3d28-ad4b-4341-9ecb-e237ee9fd734)
+![sports-x-logo-dark-2021](https://github.com/gmk99/SportsX/assets/121266544/a301f4cb-716a-46d6-9b39-bdccdcfc19dc)
+
+
 
 Foi criada uma empresa com o objetivo de revolucionar a forma como os clubes de futebol gerenciam suas operações diárias. A SportsX é a solução abrangente que visa otimizar a gestão de uma equipa futebolística em diversos aspectos-chave. Com um conjunto de funcionalidades diversificado, a plataforma oferece suporte em cinco áreas cruciais:
 
 1. Gestão de Recursos Humanos:
-SportsX facilita a administração eficiente do quadro de pessoal, permitindo o acompanhamento de contratos, desempenho dos jogadores, planos de treinamento e gestão de equipa técnica. A centralização dessas informações simplifica a tomada de decisões relacionadas ao plantel.
+SportsX facilita a administração eficiente do quadro de pessoal, permitindo o acompanhamento de contratos, desempenho dos jogadores, planos de treino e gestão de equipa técnica. A centralização dessas informações simplifica a tomada de decisões relacionadas ao plantel.
 
 2. Gestão de Bens Materiais:
-A plataforma oferece ferramentas para controlar o inventário de equipamentos, uniformes e outros ativos materiais do clube. O SportsX otimiza o processo de aquisição, distribuição e manutenção, assegurando que a equipa tenha os recursos necessários para alcançar o seu máximo desempenho.
+A plataforma oferece ferramentas para controlar o inventário de equipamentos, uniformes e outros materiais do clube. A SportsX otimiza o processo de aquisição, distribuição e manutenção, assegurando que a equipa tenha os recursos necessários para alcançar o seu máximo desempenho.
 
 3. Registo de Horário:
 Para garantir a eficiência operacional, o SportsX integra um sistema de registo de horário que monitora as atividades diárias dos membros da equipa, incluindo jogadores, equipa técnica e funcionários administrativos. Isso possibilita um planeamento mais eficaz e uma gestão otimizada do tempo.
