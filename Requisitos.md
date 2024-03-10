@@ -3,7 +3,7 @@
 ## UC 1
 Este diagrama mostra o processo de gestão de jogadores para transferências e empréstimos.
 
-![UC1](link)
+![UC1](https://github.com/gmk99/SportsX/blob/main/images/uc1.png)
 
 UC1.1 | "Adicionar à Lista de Empréstimos"
 
@@ -32,7 +32,7 @@ UC1.6 | "Dispensar Jogador"
 ## UC 2
 Este diagrama mostra o processo de determinar a duração e prescrever tratamentos necessários a jogadores lesionados.
 
-![UC2](link)
+![UC2](https://github.com/gmk99/SportsX/blob/main/images/uc2.png)
 
 UC2.1 | "Determina Duração"
 
@@ -45,7 +45,7 @@ UC2.2 | "Prescreve Tratamentos"
 ## UC 3
 Este diagrama mostra os processo realizados num dia de jogo.
 
-![UC3](link)
+![UC3](https://github.com/gmk99/SportsX/blob/main/images/uc3.png?raw=true)
 
 UC3.1 | "Define hora de Concentração"
 
