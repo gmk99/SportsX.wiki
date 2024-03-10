@@ -29,6 +29,10 @@ Este diagrama mostra o processo de gestão de jogadores para transferências e e
 
 * Descrição: Neste caso de uso, o Gestor de Transferências utiliza o sistema para dispensar um jogador da equipa. Isso implica uma ação de rescisão contratual ou libertação do jogador do seu compromisso com o clube. O gestor fornece detalhes sobre os motivos da dispensa e, se aplicável, as condições associadas.
 
+
+***
+
+
 ## UC 2
 Este diagrama mostra o processo de determinar a duração e prescrever tratamentos necessários a jogadores lesionados.
 
@@ -41,6 +45,10 @@ Este diagrama mostra o processo de determinar a duração e prescrever tratament
 **UC2.2** | "Prescreve Tratamentos"
 
 * Neste caso de uso, o Gestor de Transferências ou um membro da equipa médica utiliza o sistema para prescrever tratamentos específicos para um jogador. Isso pode envolver a criação de planos de reabilitação, administração de medicamentos, ou qualquer outra ação relacionada ao cuidado da saúde do jogador. A interface permite a entrada detalhada de tratamentos, garantindo um acompanhamento eficaz da saúde do jogador durante o período de empréstimo ou transferência.
+
+
+***
+
 
 ## UC 3
 Este diagrama mostra os processo realizados num dia de jogo.
