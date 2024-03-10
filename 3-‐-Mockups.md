@@ -2,7 +2,7 @@
 
 ## Mockup 1
 
-* Neste mockup temos a página de registo/login para a plataforma
+* Neste mockup temos a página de registo/login para a plataforma.
 
 ![Mockup1](https://github.com/gmk99/SportsX/blob/main/images/mockup_login.png)
 
